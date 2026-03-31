@@ -99,7 +99,7 @@ export function Certifications() {
                     {cert.date}
                   </div>
                   
-                  <p className="text-xs text-muted-foreground leading-relaxed mb-4 flex-grow line-clamp-2">
+                  <p className="text-sm text-muted-foreground leading-relaxed mb-4 flex-grow">
                     {cert.description}
                   </p>
                   

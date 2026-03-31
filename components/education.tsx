@@ -8,25 +8,25 @@ const education = [
   {
     degree: "B.Tech in Computer Science & Engineering",
     institution: "Lovely Professional University",
-    location: "Punjab, India",
-    period: "2022 - 2026",
-    description: "Pursuing Bachelor of Technology with focus on software development, algorithms, and artificial intelligence.",
+    location: "Phagwara, Punjab",
+    period: "Aug 2023 - Present",
+    description: "Computer Science and Engineering; CGPA: 7.33",
     current: true
   },
   {
     degree: "Intermediate (12th)",
     institution: "Sri Vidya Junior College",
-    location: "Telangana, India",
-    period: "2020 - 2022",
-    description: "Completed higher secondary education with Mathematics, Physics, and Chemistry.",
+    location: "Hyderabad, Telangana",
+    period: "Jun 2021 - May 2023",
+    description: "Percentage: 96.8",
     current: false
   },
   {
     degree: "Secondary School (10th)",
     institution: "Alphores High School",
-    location: "Telangana, India",
-    period: "2020",
-    description: "Completed secondary education with distinction, developing early interest in technology and programming.",
+    location: "Karimnagar, Telangana",
+    period: "Mar 2020 - May 2021",
+    description: "CGPA: 10",
     current: false
   }
 ]

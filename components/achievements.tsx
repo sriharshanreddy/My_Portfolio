@@ -8,11 +8,11 @@ import { Button } from '@/components/ui/button'
 const achievements = [
   {
     icon: Trophy,
-    title: "Hackathon Winner",
+    title: "Hackathon Top 20",
     event: "Tech Innovation Hackathon 2024",
-    description: "Led a team to victory in a 24-hour hackathon competition, building an innovative AI-powered solution for real-time problem-solving. Demonstrated exceptional teamwork, technical excellence, and creative thinking.",
+    description: "Participated in a 24-hour hackathon competition and built an innovative AI-powered solution for real-time problem-solving. Collaborated effectively with the team and demonstrated strong technical skills, creativity, and problem-solving under pressure.",
     achievements: [
-      "Secured 1st place among 50+ competing teams",
+      "Ranked in the Top 20 among 50+ competing teams",
       "Built scalable full-stack application",
       "Presented solution to industry judges",
       "Received mentorship from tech leaders"
